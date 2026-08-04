@@ -7,15 +7,15 @@ import {
 
 function Contact() {
   return (
-    <section id="contact" className="bg-blue-50 py-20 px-6">
+    <section id="contact" className=" back-color bg-blue-50 py-20 px-6">
       <div className="max-w-5xl mx-auto">
 
         <div className="text-center">
-          <h2 className="text-4xl font-bold text-gray-800">
-            Contact Me
+          <h2 className="text-4xl font-bold text-green-400">
+            Contact Us
           </h2>
 
-          <p className="text-gray-500 mt-4">
+          <p className="text-1xl text-gray-200 mt-4">
             Book your appointment or ask any questions.
           </p>
         </div>
@@ -55,7 +55,7 @@ function Contact() {
               </h3>
 
               <p>
-                +91 98765 43210
+                +91 82695 15304
               </p>
             </div>
           </a>
