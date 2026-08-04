@@ -42,15 +42,15 @@ const services = [
 
 function Services() {
   return (
-    <section id="services" className="bg-gray-50 py-16 px-6">
+    <section id="services" className="back-color bg-gray-50 py-16 px-6">
       <div className="max-w-6xl mx-auto">
         {/* Heading */}
         <div className="text-center">
-          <h2 className="text-3xl font-bold text-gray-800">
+          <h2 className="text-3xl font-bold text-green-400 ">
             Our Services
           </h2>
 
-          <p className="text-gray-500 mt-3">
+          <p className="text-white mt-3">
             We provide reliable and professional laboratory services at your
             doorstep.
           </p>
@@ -61,7 +61,7 @@ function Services() {
           {services.map((service, index) => (
             <div
               key={index}
-              className="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 p-6 text-center"
+              className="card-color bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 p-6 text-center"
             >
               <div className="flex justify-center mb-4">
                 {service.icon}

@@ -42,15 +42,15 @@ const features = [
 
 function WhyChooseUs() {
   return (
-    <section id="why" className="bg-white py-20 px-6">
+    <section id="why" className="back-color py-20 px-6">
       <div className="max-w-7xl mx-auto">
 
         <div className="text-center">
-          <h2 className="text-4xl font-bold">
+          <h2 className="text-4xl text-green-500 font-bold">
             Why Choose Us?
           </h2>
 
-          <p className="text-gray-500 mt-4">
+          <p className="text-white mt-4">
             Trusted healthcare services with quality, care and convenience.
           </p>
         </div>
@@ -60,7 +60,7 @@ function WhyChooseUs() {
           {features.map((feature, index) => (
             <div
               key={index}
-              className="bg-gray-50 rounded-2xl p-8 shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2"
+              className=" card-color bg-gray-50 rounded-2xl p-8 shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2"
             >
               <div className="mb-5">
                 {feature.icon}

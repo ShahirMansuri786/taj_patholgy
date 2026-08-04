@@ -20,3 +20,26 @@ body{
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
+
+.swiper-pagination{
+    position: relative !important;
+    margin-top:35px;
+}
+
+.swiper-pagination-bullet{
+    width:12px;
+    height:12px;
+    background:#0D5DB8;
+    opacity:1;
+}
+
+.swiper-pagination-bullet-active{
+    background:#F8BE2C;
+}
+.back-color{
+    background-color: #4a4b4b;
+}
+
+.card-color{
+    background-color: #d6dcde;
+}
